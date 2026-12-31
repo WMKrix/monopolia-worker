@@ -1,2 +1,0 @@
-# monopolia-worker
-monopolia worker
